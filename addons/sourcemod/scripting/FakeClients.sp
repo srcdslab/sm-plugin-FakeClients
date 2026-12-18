@@ -30,7 +30,7 @@ public Plugin myinfo = {
 	name        = "FakeClients",
 	author      = "Tsunami, .Rushaway",
 	description = "Put fake clients in server with tier system",
-	version     = "3.1.0",
+	version     = "3.1.1",
 	url         = "https://github.com/srcdslab/sm-plugin-FakeClients"
 }
 
